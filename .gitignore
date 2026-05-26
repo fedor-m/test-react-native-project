@@ -33,11 +33,16 @@ yarn-error.*
 # local env files
 .env*.local
 
+# vscode
+.vscode
+
 # typescript
 *.tsbuildinfo
-
-app-example
 
 # generated native folders
 /ios
 /android
+
+# configs
+.editorconfig
+*prettierrc*
